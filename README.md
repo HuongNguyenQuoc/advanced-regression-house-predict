@@ -18,20 +18,6 @@ This project builds a Machine Learning model to predict house prices based on va
 
 * This is a: Regression Problem
 
-
-The goal is to minimize prediction error and improve model accuracy.
-
-📂 Project Structure
-.
-├── train.csv
-├── test.csv
-├── data_description.txt
-├── Advanced_Regression_HousePredict.ipynb
-├── output.csv
-├── sample_submission.csv
-├── README.md
-└── .gitignore
-
 ⚙️ Tech Stack
 
   Python
